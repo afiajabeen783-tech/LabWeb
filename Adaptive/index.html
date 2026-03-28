@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Connect - University Communication Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="4" y="4" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 16L20 24L28 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Campus Connect</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#announcements" class="nav-link">Announcements</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">University Platform</div>
+            <h1 class="hero-title">Campus Connect</h1>
+            <p class="hero-tagline">Bridging students, faculty, and campus life through seamless communication and community engagement</p>
+            <div class="hero-buttons">
+                <a href="#announcements" class="btn btn-primary">Explore Updates</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">5,000+</div>
+                    <div class="stat-label">Active Students</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Faculty Members</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Events Monthly</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements Section -->
+    <section id="announcements" class="announcements">
+        <div class="section-header">
+            <div class="section-badge">Latest Updates</div>
+            <h2 class="section-title">Announcements</h2>
+            <p class="section-description">Stay informed with the latest news and updates from across campus</p>
+        </div>
+        <div class="announcements-grid">
+            <article class="announcement-card featured">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="card-category">Academic</span>
+                        <span class="card-date">March 24, 2026</span>
+                    </div>
+                    <h3 class="card-title">Spring Semester Registration Now Open</h3>
+                    <p class="card-description">Course registration for the Spring 2026 semester begins today. Students can now access the online portal to select their courses and build their schedules.</p>
+                    <div class="card-footer">
+                        <span class="card-author">Registrar's Office</span>
+                        <a href="#" class="card-link">Read More →</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="announcement-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="card-category">Campus Life</span>
+                        <span class="card-date">March 22, 2026</span>
+                    </div>
+                    <h3 class="card-title">Library Extended Hours During Finals</h3>
+                    <p class="card-description">The main library will operate 24/7 during the final examination period. Additional study spaces and resources will be available to support students.</p>
+                    <div class="card-footer">
+                        <span class="card-author">Library Services</span>
+                        <a href="#" class="card-link">Read More →</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="announcement-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="card-category">Career Services</span>
+                        <span class="card-date">March 20, 2026</span>
+                    </div>
+                    <h3 class="card-title">Virtual Career Fair - April 5th</h3>
+                    <p class="card-description">Join us for our annual virtual career fair featuring over 100 employers. Connect with recruiters, submit applications, and explore opportunities across industries.</p>
+                    <div class="card-footer">
+                        <span class="card-author">Career Development</span>
+                        <a href="#" class="card-link">Read More →</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="announcement-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.7088 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="card-content">
+                    <div class="card-meta">
+                        <span class="card-category">Health & Wellness</span>
+                        <span class="card-date">March 18, 2026</span>
+                    </div>
+                    <h3 class="card-title">Free Health Screenings Available</h3>
+                    <p class="card-description">Student Health Services is offering complimentary health screenings throughout the month. Schedule your appointment online to maintain optimal wellness.</p>
+                    <div class="card-footer">
+                        <span class="card-author">Health Services</span>
+                        <a href="#" class="card-link">Read More →</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="section-header">
+            <div class="section-badge">Upcoming</div>
+            <h2 class="section-title">Campus Events</h2>
+            <p class="section-description">Discover exciting events and activities happening on campus</p>
+        </div>
+        <div class="events-grid">
+            <article class="event-card highlight">
+                <div class="event-image">
+                    <div class="event-date-badge">
+                        <span class="date-day">28</span>
+                        <span class="date-month">MAR</span>
+                    </div>
+                    <div class="event-image-placeholder">
+                        <svg viewBox="0 0 200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="140" fill="url(#grad1)"/>
+                            <path d="M100 40L120 80H80L100 40Z" fill="white" opacity="0.2"/>
+                            <circle cx="100" cy="100" r="25" fill="white" opacity="0.15"/>
+                            <defs>
+                                <linearGradient id="grad1" x1="0" y1="0" x2="200" y2="140">
+                                    <stop offset="0%" stop-color="#2D4F8C"/>
+                                    <stop offset="100%" stop-color="#1B3461"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <div class="event-meta">
+                        <span class="event-category">Workshop</span>
+                        <span class="event-time">2:00 PM - 5:00 PM</span>
+                    </div>
+                    <h3 class="event-title">AI & Machine Learning Workshop</h3>
+                    <p class="event-description">Join our hands-on workshop exploring the fundamentals of artificial intelligence and machine learning. Perfect for beginners and intermediate learners.</p>
+                    <div class="event-details">
+                        <div class="event-detail">
+                            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 2C6.13 2 3 5.13 3 9C3 13.17 10 20 10 20C10 20 17 13.17 17 9C17 5.13 13.87 2 10 2Z" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="10" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>Engineering Building, Room 301</span>
+                        </div>
+                        <div class="event-detail">
+                            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 3H3C1.9 3 1 3.9 1 5V15C1 16.1 1.9 17 3 17H17C18.1 17 19 16.1 19 15V5C19 3.9 18.1 3 17 3Z" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M1 7H19" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>50 seats available</span>
+                        </div>
+                    </div>
+                    <a href="#" class="event-button">Register Now</a>
+                </div>
+            </article>
+
+            <article class="event-card">
+                <div class="event-image">
+                    <div class="event-date-badge">
+                        <span class="date-day">02</span>
+                        <span class="date-month">APR</span>
+                    </div>
+                    <div class="event-image-placeholder">
+                        <svg viewBox="0 0 200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="140" fill="url(#grad2)"/>
+                            <circle cx="60" cy="60" r="30" fill="white" opacity="0.15"/>
+                            <circle cx="140" cy="100" r="35" fill="white" opacity="0.1"/>
+                            <defs>
+                                <linearGradient id="grad2" x1="0" y1="0" x2="200" y2="140">
+                                    <stop offset="0%" stop-color="#4A6FA5"/>
+                                    <stop offset="100%" stop-color="#2D4F8C"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <div class="event-meta">
+                        <span class="event-category">Social</span>
+                        <span class="event-time">6:00 PM - 9:00 PM</span>
+                    </div>
+                    <h3 class="event-title">Spring Semester Networking Mixer</h3>
+                    <p class="event-description">Connect with fellow students, alumni, and faculty members in a relaxed social environment. Light refreshments provided.</p>
+                    <div class="event-details">
+                        <div class="event-detail">
+                            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 2C6.13 2 3 5.13 3 9C3 13.17 10 20 10 20C10 20 17 13.17 17 9C17 5.13 13.87 2 10 2Z" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="10" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>Student Union Hall</span>
+                        </div>
+                        <div class="event-detail">
+                            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 3H3C1.9 3 1 3.9 1 5V15C1 16.1 1.9 17 3 17H17C18.1 17 19 16.1 19 15V5C19 3.9 18.1 3 17 3Z" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M1 7H19" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>Free admission</span>
+                        </div>
+                    </div>
+                    <a href="#" class="event-button">RSVP Now</a>
+                </div>
+            </article>
+
+            <article class="event-card">
+                <div class="event-image">
+                    <div class="event-date-badge">
+                        <span class="date-day">10</span>
+                        <span class="date-month">APR</span>
+                    </div>
+                    <div class="event-image-placeholder">
+                        <svg viewBox="0 0 200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="140" fill="url(#grad3)"/>
+                            <rect x="50" y="40" width="100" height="60" fill="white" opacity="0.12" rx="4"/>
+                            <circle cx="100" cy="70" r="15" fill="white" opacity="0.2"/>
+                            <defs>
+                                <linearGradient id="grad3" x1="0" y1="0" x2="200" y2="140">
+                                    <stop offset="0%" stop-color="#5B7DB1"/>
+                                    <stop offset="100%" stop-color="#3A5A8C"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <div class="event-meta">
+                        <span class="event-category">Lecture</span>
+                        <span class="event-time">4:00 PM - 6:00 PM</span>
+                    </div>
+                    <h3 class="event-title">Guest Speaker: Dr. Sarah Chen</h3>
+                    <p class="event-description">Renowned data scientist Dr. Sarah Chen discusses the future of quantum computing and its implications for technology and society.</p>
+                    <div class="event-details">
+                        <div class="event-detail">
+                            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 2C6.13 2 3 5.13 3 9C3 13.17 10 20 10 20C10 20 17 13.17 17 9C17 5.13 13.87 2 10 2Z" stroke="currentColor" stroke-width="1.5"/>
+                                <circle cx="10" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>Main Auditorium</span>
+                        </div>
+                        <div class="event-detail">
+                            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 3H3C1.9 3 1 3.9 1 5V15C1 16.1 1.9 17 3 17H17C18.1 17 19 16.1 19 15V5C19 3.9 18.1 3 17 3Z" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M1 7H19" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                            <span>200 seats available</span>
+                        </div>
+                    </div>
+                    <a href="#" class="event-button">Reserve Seat</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="section-badge">Get In Touch</div>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="contact-description">Have questions or need assistance? We're here to help. Reach out to us through any of the following channels.</p>
+                
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <div class="method-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="method-content">
+                            <h4 class="method-title">Email</h4>
+                            <a href="mailto:info@campusconnect.edu" class="method-value">info@campusconnect.edu</a>
+                            <p class="method-description">We typically respond within 24 hours</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="method-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7293C21.7209 20.9845 21.5573 21.2136 21.3521 21.4019C21.1468 21.5901 20.9046 21.7335 20.6407 21.8227C20.3769 21.9119 20.0974 21.9451 19.82 21.92C16.7428 21.5856 13.787 20.5341 11.19 18.85C8.77382 17.3147 6.72533 15.2662 5.18999 12.85C3.49997 10.2412 2.44824 7.27099 2.11999 4.18C2.095 3.90347 2.12787 3.62476 2.21649 3.36162C2.30512 3.09849 2.44756 2.85669 2.63476 2.65162C2.82196 2.44655 3.0498 2.28271 3.30379 2.17052C3.55777 2.05833 3.83233 2.00026 4.10999 2H7.10999C7.59524 1.99522 8.06572 2.16708 8.43369 2.48353C8.80166 2.79999 9.04201 3.23945 9.10999 3.72C9.23662 4.68007 9.47144 5.62273 9.80999 6.53C9.94454 6.88792 9.97366 7.27691 9.8939 7.65088C9.81415 8.02485 9.62886 8.36811 9.35999 8.64L8.08999 9.91C9.51355 12.4135 11.5864 14.4864 14.09 15.91L15.36 14.64C15.6319 14.3711 15.9751 14.1858 16.3491 14.1061C16.7231 14.0263 17.1121 14.0555 17.47 14.19C18.3773 14.5286 19.3199 14.7634 20.28 14.89C20.7658 14.9585 21.2094 15.2032 21.5265 15.5775C21.8437 15.9518 22.0122 16.4296 22 16.92Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="method-content">
+                            <h4 class="method-title">Phone</h4>
+                            <a href="tel:+1234567890" class="method-value">+1 (234) 567-890</a>
+                            <p class="method-description">Monday - Friday, 9AM - 5PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="method-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="method-content">
+                            <h4 class="method-title">Office</h4>
+                            <p class="method-value">123 University Avenue<br>Campus Building, Suite 200</p>
+                            <p class="method-description">Visit us during business hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form class="contact-form">
+                    <h3 class="form-title">Send us a message</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us more about your inquiry..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        Send Message
+                        <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="4" y="4" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 16L20 24L28 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Campus Connect</span>
+                </div>
+                <p class="footer-description">Empowering university communities through seamless communication and engagement.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01" stroke="white" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#announcements">Announcements</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Student Portal</a></li>
+                    <li><a href="#">Faculty Directory</a></li>
+                    <li><a href="#">Campus Map</a></li>
+                    <li><a href="#">Academic Calendar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-heading">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Campus Connect. All rights reserved.</p>
+            <p>Designed with care for the university community</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Active navigation link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Form submission
+        document.querySelector('.contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
